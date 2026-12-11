@@ -1,0 +1,162 @@
+# Instalar Santorini Estudio
+
+Para el equipo de Santorini. La primera vez toma unos 20 minutos, casi todo en descargas.
+
+## 0. Antes de empezar
+
+- **Atajo:** en vez de seguir esta guía a mano, pega en Claude Code el prompt de
+  [PROMPT-INSTALACION.md](PROMPT-INSTALACION.md) y Claude hace todo esto por ti.
+- **Claude Code** instalado y con sesión iniciada (`claude` en la terminal responde).
+- Windows 10/11, macOS o Linux, con 8 GB de RAM o más y 15 GB libres.
+
+## 1. Programas del computador
+
+En Windows, desde PowerShell (uno por uno):
+
+```powershell
+winget install OpenJS.NodeJS.LTS
+```
+```powershell
+winget install Gyan.FFmpeg
+```
+```powershell
+winget install Python.Python.3.12
+```
+```powershell
+winget install Git.Git
+```
+
+Opcional, para que el crítico lea los textos en pantalla:
+
+```powershell
+winget install UB-Mannheim.TesseractOCR
+```
+
+Cierra y vuelve a abrir la terminal para que tome los programas nuevos.
+
+En macOS: `brew install node ffmpeg python@3.12 git tesseract`. En Linux (Debian/Ubuntu):
+`sudo apt install nodejs npm ffmpeg python3-venv git tesseract-ocr`.
+
+## 2. Bajar el estudio
+
+El programa vive en una carpeta propia (`santorini-estudio` en tu usuario), fuera del Escritorio: así OneDrive no
+sincroniza sus miles de archivos. El material del equipo va en la carpeta del Escritorio del paso 2b.
+
+```powershell
+git clone https://github.com/El-Master-IA/santorini-estudio.git $HOME\santorini-estudio
+```
+```powershell
+cd $HOME\santorini-estudio\studio; npm ci
+```
+
+Python del estudio (queda dentro de la carpeta, no toca el resto del computador):
+
+```powershell
+cd $HOME\santorini-estudio; py -3.12 -m venv .venv
+```
+```powershell
+.venv\Scripts\python -m pip install faster-whisper numpy scipy yt-dlp
+```
+
+En macOS o Linux: `python3 -m venv .venv && .venv/bin/pip install faster-whisper numpy scipy yt-dlp`.
+
+Dile a Claude dónde está el estudio (una vez; luego cierra y abre la terminal):
+
+```powershell
+setx SANTORINI_ESTUDIO_HOME "$HOME\santorini-estudio"
+```
+
+En macOS o Linux agrega `export SANTORINI_ESTUDIO_HOME=~/santorini-estudio` a `~/.zshrc` o `~/.bashrc`.
+
+## 2b. Carpeta de trabajo en el Escritorio
+
+`scripts/instalar.ps1` la crea sola. A mano: en el Escritorio, una carpeta `Santorini Estudio` con
+
+```
+01 Crudos       grabaciones sin editar
+02 Podcast      episodios completos
+03 Productos    una carpeta por producto: fotos y descripción
+04 Referentes   videos o un .txt con links de reels que les gustan
+05 Entregas     aquí deja Claude los videos terminados, por fecha
+```
+
+y, en la carpeta del estudio, un `estudio.local.json` que le dice al estudio dónde están (ejemplo en Windows):
+
+```json
+{
+  "carpetas": {
+    "raiz": "C:\\Users\\<usuario>\\Desktop\\Santorini Estudio",
+    "crudos": "C:\\Users\\<usuario>\\Desktop\\Santorini Estudio\\01 Crudos",
+    "podcast": "C:\\Users\\<usuario>\\Desktop\\Santorini Estudio\\02 Podcast",
+    "productos": "C:\\Users\\<usuario>\\Desktop\\Santorini Estudio\\03 Productos",
+    "referentes": "C:\\Users\\<usuario>\\Desktop\\Santorini Estudio\\04 Referentes",
+    "entregas": "C:\\Users\\<usuario>\\Desktop\\Santorini Estudio\\05 Entregas"
+  }
+}
+```
+
+`estudio.local.json` es solo de este computador (no está en git): ahí van también los cambios del
+modelo de Whisper, para que `git pull` nunca choque. `bash scripts/carpetas.sh` muestra las rutas que está usando.
+
+## 3. Conectarlo a Claude Code
+
+```powershell
+claude plugin marketplace add El-Master-IA/santorini-estudio
+```
+```powershell
+claude plugin install santorini-estudio@santorini-estudio
+```
+
+O desde una sesión de Claude Code:
+
+```
+/plugin marketplace add El-Master-IA/santorini-estudio
+/plugin install santorini-estudio@santorini-estudio
+```
+
+## 4. Probar
+
+Abre Claude Code y escribe `/santorini-doctor`. Tiene que decir **"Listo: nada obligatorio falta"**; si algo falta,
+te dice el comando para instalarlo.
+
+Después, la prueba de render (5 segundos con la marca de Santorini, sale en `studio/out/humo/`):
+
+```powershell
+cd $HOME\santorini-estudio; bash scripts/humo.sh
+```
+
+La primera vez descarga el navegador que usa el render (unos 100 MB). El instalador ya baja el modelo de Whisper
+(unos 1,5 GB con `medium`); si lo instalaste a mano, se baja en la primera transcripción.
+
+## 5. Usarlo
+
+En Claude Code, desde cualquier carpeta: `/mm-catalogo` para ver las plantillas, `/mm-plantilla` para hacer un video
+con una de ellas, `/master-motion` para una pieza a medida. El catálogo visual está en
+`santorini-estudio\catalogo\index.html` (ábrelo con un servidor local: `npx http-server catalogo -p 5190`).
+Los videos terminados quedan en `Escritorio\Santorini Estudio\05 Entregas\<fecha>\`.
+
+## 6. Actualizar
+
+Cuando IA Master Tech avise de una versión nueva:
+
+Lo más simple: doble clic en `Actualizar Santorini Estudio.cmd` (en la carpeta del Escritorio). Hace lo mismo que:
+
+```powershell
+powershell -ExecutionPolicy Bypass -File $HOME\santorini-estudio\scripts\instalar.ps1 -SinHumo
+```
+
+O a mano:
+
+```powershell
+cd $HOME\santorini-estudio; git pull; cd studio; npm ci
+```
+```powershell
+claude plugin update santorini-estudio@santorini-estudio
+```
+
+`git pull` no toca `trabajo/`, `estudio.local.json`, los renders de `studio/out/` ni las carpetas del Escritorio.
+
+## Licencia de Remotion
+
+El render usa Remotion. Para empresas de más de 3 personas, Remotion pide una Company License (remotion.pro).
+Cuando Santorini la compre, guarda el id de la licencia en un archivo `.remotion-licencia` en la raíz del estudio.

@@ -1,0 +1,427 @@
+{
+  "variante": "pizarra",
+  "titulo": [
+    "Tu pedido",
+    "*en Santorini*"
+  ],
+  "etiqueta": "Tutorial",
+  "segundosIntro": 4.94,
+  "segundosTarjeta": 2,
+  "pasos": [
+    {
+      "titulo": "Elige tu kit",
+      "segundos": 6.69,
+      "media": "",
+      "zonas": [
+        {
+          "x": 0.05,
+          "y": 0.1,
+          "w": 0.3,
+          "h": 0.36,
+          "en": 0.7,
+          "nota": "Categorías"
+        },
+        {
+          "x": 0.55,
+          "y": 0.56,
+          "w": 0.38,
+          "h": 0.3,
+          "en": 3.1,
+          "nota": "Kits con regalo"
+        }
+      ]
+    },
+    {
+      "titulo": "Escríbenos por WhatsApp",
+      "segundos": 5.18,
+      "media": "",
+      "zonas": [
+        {
+          "x": 0.3,
+          "y": 0.62,
+          "w": 0.5,
+          "h": 0.24,
+          "en": 1.4,
+          "nota": "Asesoría"
+        }
+      ]
+    },
+    {
+      "titulo": "Confirma y recibe",
+      "segundos": 6.66,
+      "media": "",
+      "zonas": [
+        {
+          "x": 0.08,
+          "y": 0.68,
+          "w": 0.84,
+          "h": 0.24,
+          "en": 0.5,
+          "nota": "Pagas al recibir"
+        }
+      ]
+    }
+  ],
+  "resultado": {
+    "media": "",
+    "texto": "Tu pedido, en casa",
+    "segundos": 4.75
+  },
+  "voz": "",
+  "palabras": [
+    {
+      "word": "Hoy",
+      "start": 0.3,
+      "end": 0.57
+    },
+    {
+      "word": "te",
+      "start": 0.62,
+      "end": 0.85
+    },
+    {
+      "word": "muestro",
+      "start": 0.9,
+      "end": 1.39
+    },
+    {
+      "word": "cómo",
+      "start": 1.44,
+      "end": 1.76
+    },
+    {
+      "word": "pedir",
+      "start": 1.81,
+      "end": 2.18
+    },
+    {
+      "word": "en",
+      "start": 2.23,
+      "end": 2.45
+    },
+    {
+      "word": "Santorini,",
+      "start": 2.5,
+      "end": 3.09
+    },
+    {
+      "word": "sin",
+      "start": 3.36,
+      "end": 3.64
+    },
+    {
+      "word": "complicaciones.",
+      "start": 3.69,
+      "end": 4.47
+    },
+    {
+      "word": "Paso",
+      "start": 4.94,
+      "end": 5.26
+    },
+    {
+      "word": "uno:",
+      "start": 5.31,
+      "end": 5.62
+    },
+    {
+      "word": "entra",
+      "start": 5.89,
+      "end": 6.26
+    },
+    {
+      "word": "a",
+      "start": 6.31,
+      "end": 6.48
+    },
+    {
+      "word": "la",
+      "start": 6.53,
+      "end": 6.76
+    },
+    {
+      "word": "tienda",
+      "start": 6.81,
+      "end": 7.26
+    },
+    {
+      "word": "y",
+      "start": 7.31,
+      "end": 7.49
+    },
+    {
+      "word": "elige",
+      "start": 7.54,
+      "end": 7.9
+    },
+    {
+      "word": "tu",
+      "start": 7.95,
+      "end": 8.18
+    },
+    {
+      "word": "kit.",
+      "start": 8.23,
+      "end": 8.54
+    },
+    {
+      "word": "Mira",
+      "start": 9.01,
+      "end": 9.32
+    },
+    {
+      "word": "las",
+      "start": 9.38,
+      "end": 9.65
+    },
+    {
+      "word": "categorías:",
+      "start": 9.7,
+      "end": 10.3
+    },
+    {
+      "word": "Kits,",
+      "start": 10.57,
+      "end": 10.92
+    },
+    {
+      "word": "Íntimo,",
+      "start": 11.19,
+      "end": 11.61
+    },
+    {
+      "word": "Corporal",
+      "start": 11.88,
+      "end": 12.38
+    },
+    {
+      "word": "y",
+      "start": 12.43,
+      "end": 12.61
+    },
+    {
+      "word": "Premium.",
+      "start": 12.66,
+      "end": 13.16
+    },
+    {
+      "word": "Paso",
+      "start": 13.63,
+      "end": 13.95
+    },
+    {
+      "word": "dos:",
+      "start": 14,
+      "end": 14.27
+    },
+    {
+      "word": "escríbenos",
+      "start": 14.54,
+      "end": 15.14
+    },
+    {
+      "word": "por",
+      "start": 15.19,
+      "end": 15.5
+    },
+    {
+      "word": "WhatsApp",
+      "start": 15.55,
+      "end": 16.05
+    },
+    {
+      "word": "y",
+      "start": 16.1,
+      "end": 16.28
+    },
+    {
+      "word": "te",
+      "start": 16.33,
+      "end": 16.56
+    },
+    {
+      "word": "asesoramos.",
+      "start": 16.61,
+      "end": 17.25
+    },
+    {
+      "word": "Cuéntanos",
+      "start": 17.72,
+      "end": 18.27
+    },
+    {
+      "word": "qué",
+      "start": 18.32,
+      "end": 18.59
+    },
+    {
+      "word": "buscas",
+      "start": 18.64,
+      "end": 19.05
+    },
+    {
+      "word": "y",
+      "start": 19.1,
+      "end": 19.32
+    },
+    {
+      "word": "te",
+      "start": 19.37,
+      "end": 19.59
+    },
+    {
+      "word": "recomendamos.",
+      "start": 19.64,
+      "end": 20.34
+    },
+    {
+      "word": "Paso",
+      "start": 20.81,
+      "end": 21.12
+    },
+    {
+      "word": "tres:",
+      "start": 21.17,
+      "end": 21.53
+    },
+    {
+      "word": "confirma",
+      "start": 21.8,
+      "end": 22.31
+    },
+    {
+      "word": "tu",
+      "start": 22.36,
+      "end": 22.58
+    },
+    {
+      "word": "pedido.",
+      "start": 22.63,
+      "end": 23.04
+    },
+    {
+      "word": "Pagas",
+      "start": 23.51,
+      "end": 23.92
+    },
+    {
+      "word": "al",
+      "start": 23.97,
+      "end": 24.19
+    },
+    {
+      "word": "recibir",
+      "start": 24.24,
+      "end": 24.7
+    },
+    {
+      "word": "y",
+      "start": 24.75,
+      "end": 24.93
+    },
+    {
+      "word": "te",
+      "start": 24.98,
+      "end": 25.24
+    },
+    {
+      "word": "llega",
+      "start": 25.29,
+      "end": 25.66
+    },
+    {
+      "word": "en",
+      "start": 25.71,
+      "end": 25.93
+    },
+    {
+      "word": "dos",
+      "start": 25.98,
+      "end": 26.25
+    },
+    {
+      "word": "a",
+      "start": 26.3,
+      "end": 26.52
+    },
+    {
+      "word": "cinco",
+      "start": 26.57,
+      "end": 26.94
+    },
+    {
+      "word": "días",
+      "start": 26.99,
+      "end": 27.3
+    },
+    {
+      "word": "hábiles",
+      "start": 27.35,
+      "end": 27.81
+    },
+    {
+      "word": "a",
+      "start": 27.86,
+      "end": 28.08
+    },
+    {
+      "word": "toda",
+      "start": 28.13,
+      "end": 28.45
+    },
+    {
+      "word": "Colombia.",
+      "start": 28.5,
+      "end": 29
+    },
+    {
+      "word": "Este",
+      "start": 29.47,
+      "end": 29.79
+    },
+    {
+      "word": "es",
+      "start": 29.84,
+      "end": 30.11
+    },
+    {
+      "word": "el",
+      "start": 30.16,
+      "end": 30.38
+    },
+    {
+      "word": "resultado:",
+      "start": 30.43,
+      "end": 30.98
+    },
+    {
+      "word": "tu",
+      "start": 31.25,
+      "end": 31.48
+    },
+    {
+      "word": "pedido",
+      "start": 31.53,
+      "end": 31.98
+    },
+    {
+      "word": "en",
+      "start": 32.03,
+      "end": 32.25
+    },
+    {
+      "word": "casa.",
+      "start": 32.3,
+      "end": 32.62
+    }
+  ],
+  "claves": [
+    "Santorini",
+    "kit",
+    "WhatsApp",
+    "asesoramos",
+    "recibir",
+    "resultado"
+  ],
+  "colores": {}
+}

@@ -1,0 +1,124 @@
+[
+ {
+  "id": "00",
+  "cap": 0,
+  "vo": "s00",
+  "layout": "full",
+  "segs": [
+   {
+    "name": "hook",
+    "file": "trabajo/mi-pieza/clips/hook.mp4",
+    "from": 0,
+    "rate": 1
+   }
+  ]
+ },
+ {
+  "id": "01",
+  "cap": 1,
+  "vo": "s01",
+  "num": "PASO 1",
+  "title": "Elige tu categoría",
+  "titleSize": 76,
+  "stores": {
+   "s": 0.45,
+   "e": 2.95
+  },
+  "segs": [
+   {
+    "clip": "categorias",
+    "from": 0,
+    "rate": 0.5,
+    "dur": 3.0
+   },
+   {
+    "clip": "categorias",
+    "from": 1.0,
+    "rate": 1.2
+   }
+  ],
+  "zooms": [
+   {
+    "t": 4.0,
+    "x": 0.5,
+    "y": 0.5,
+    "s": 1.2,
+    "d": 2.0
+   }
+  ]
+ },
+ {
+  "id": "02",
+  "cap": 2,
+  "vo": "s02",
+  "num": "PASO 2",
+  "title": "Elige tu kit",
+  "titleSize": 96,
+  "segs": [
+   {
+    "clip": "producto",
+    "from": 0,
+    "rate": 0.8,
+    "dur": 3.0
+   },
+   {
+    "clip": "guia-de-categorias",
+    "from": 0,
+    "rate": 1
+   }
+  ]
+ },
+ {
+  "id": "03",
+  "cap": 3,
+  "vo": "s03",
+  "num": "PASO 3",
+  "title": "Personaliza",
+  "titleSize": 120,
+  "segs": [
+   {
+    "clip": "personalizados",
+    "from": 0,
+    "rate": 0.9
+   }
+  ],
+  "zooms": [
+   {
+    "t": 3.0,
+    "x": 0.5,
+    "y": 0.6,
+    "s": 1.25,
+    "d": 2.0
+   }
+  ]
+ },
+ {
+  "id": "04",
+  "cap": 4,
+  "vo": "s04",
+  "num": "PASO 4",
+  "title": "Cotiza por WhatsApp",
+  "titleSize": 84,
+  "segs": [
+   {
+    "clip": "whatsapp",
+    "from": 0,
+    "rate": 0.9
+   }
+  ]
+ },
+ {
+  "id": "05",
+  "cap": 5,
+  "vo": "s05",
+  "layout": "full",
+  "noCaps": true,
+  "segs": [
+   {
+    "name": "outro",
+    "file": "trabajo/mi-pieza/clips/outro.mp4",
+    "from": 0
+   }
+  ]
+ }
+]

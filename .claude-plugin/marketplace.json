@@ -1,0 +1,18 @@
+{
+  "name": "santorini-estudio",
+  "owner": {
+    "name": "IA Master Tech",
+    "url": "https://github.com/AlexanderKast"
+  },
+  "metadata": {
+    "description": "Estudio de video de Santorini para Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "santorini-estudio",
+      "source": "./",
+      "description": "Estudio de video de Santorini: /santorini-doctor, /master-motion, /mm-plantilla, /mm-catalogo, /mm-render y /replicar. Próximos: /editar-crudo, /podcast y /video-producto.",
+      "version": "0.1.0"
+    }
+  ]
+}

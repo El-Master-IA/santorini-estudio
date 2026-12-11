@@ -1,0 +1,25 @@
+{
+  "beats": [
+    {
+      "texto": "Adiós vello sin dolor",
+      "segundos": 1.6,
+      "media": "",
+      "punch": true
+    },
+    {
+      "texto": "Pagas al recibir",
+      "segundos": 1.1,
+      "media": "",
+      "punch": true
+    },
+    {
+      "texto": "Envío a toda Colombia",
+      "segundos": 1.5,
+      "media": "",
+      "punch": true
+    }
+  ],
+  "cierre": "Santorini",
+  "segundosCierre": 2,
+  "colores": {}
+}

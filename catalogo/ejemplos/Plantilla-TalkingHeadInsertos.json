@@ -1,0 +1,612 @@
+{
+  "variante": "pantalla-pasos",
+  "media": "",
+  "palabras": [
+    {
+      "word": "¿Quieres",
+      "start": 0.3,
+      "end": 0.76
+    },
+    {
+      "word": "decirle",
+      "start": 0.81,
+      "end": 1.27
+    },
+    {
+      "word": "adiós",
+      "start": 1.32,
+      "end": 1.72
+    },
+    {
+      "word": "al",
+      "start": 1.77,
+      "end": 2
+    },
+    {
+      "word": "vello",
+      "start": 2.05,
+      "end": 2.41
+    },
+    {
+      "word": "sin",
+      "start": 2.46,
+      "end": 2.73
+    },
+    {
+      "word": "dolor?",
+      "start": 2.78,
+      "end": 3.19
+    },
+    {
+      "word": "Es",
+      "start": 3.66,
+      "end": 3.88
+    },
+    {
+      "word": "más",
+      "start": 3.93,
+      "end": 4.2
+    },
+    {
+      "word": "fácil",
+      "start": 4.25,
+      "end": 4.62
+    },
+    {
+      "word": "de",
+      "start": 4.67,
+      "end": 4.93
+    },
+    {
+      "word": "lo",
+      "start": 4.98,
+      "end": 5.21
+    },
+    {
+      "word": "que",
+      "start": 5.26,
+      "end": 5.53
+    },
+    {
+      "word": "parece.",
+      "start": 5.58,
+      "end": 5.99
+    },
+    {
+      "word": "Paso",
+      "start": 6.46,
+      "end": 6.82
+    },
+    {
+      "word": "uno:",
+      "start": 6.87,
+      "end": 7.14
+    },
+    {
+      "word": "entra",
+      "start": 7.41,
+      "end": 7.77
+    },
+    {
+      "word": "a",
+      "start": 7.82,
+      "end": 8
+    },
+    {
+      "word": "la",
+      "start": 8.05,
+      "end": 8.31
+    },
+    {
+      "word": "tienda",
+      "start": 8.36,
+      "end": 8.78
+    },
+    {
+      "word": "y",
+      "start": 8.83,
+      "end": 9
+    },
+    {
+      "word": "elige",
+      "start": 9.05,
+      "end": 9.42
+    },
+    {
+      "word": "el",
+      "start": 9.47,
+      "end": 9.73
+    },
+    {
+      "word": "Kit",
+      "start": 9.78,
+      "end": 10.05
+    },
+    {
+      "word": "La",
+      "start": 10.1,
+      "end": 10.33
+    },
+    {
+      "word": "Segura,",
+      "start": 10.38,
+      "end": 10.79
+    },
+    {
+      "word": "que",
+      "start": 11.06,
+      "end": 11.37
+    },
+    {
+      "word": "trae",
+      "start": 11.42,
+      "end": 11.74
+    },
+    {
+      "word": "el",
+      "start": 11.79,
+      "end": 12.01
+    },
+    {
+      "word": "depilador",
+      "start": 12.06,
+      "end": 12.62
+    },
+    {
+      "word": "Depilya",
+      "start": 12.67,
+      "end": 13.16
+    },
+    {
+      "word": "en",
+      "start": 13.21,
+      "end": 13.44
+    },
+    {
+      "word": "gel",
+      "start": 13.49,
+      "end": 13.76
+    },
+    {
+      "word": "y",
+      "start": 13.81,
+      "end": 13.99
+    },
+    {
+      "word": "el",
+      "start": 14.04,
+      "end": 14.3
+    },
+    {
+      "word": "aclarador.",
+      "start": 14.35,
+      "end": 14.9
+    },
+    {
+      "word": "Aplica",
+      "start": 15.37,
+      "end": 15.79
+    },
+    {
+      "word": "el",
+      "start": 15.84,
+      "end": 16.06
+    },
+    {
+      "word": "gel",
+      "start": 16.11,
+      "end": 16.42
+    },
+    {
+      "word": "y",
+      "start": 16.47,
+      "end": 16.65
+    },
+    {
+      "word": "fíjate:",
+      "start": 16.7,
+      "end": 17.11
+    },
+    {
+      "word": "adiós",
+      "start": 17.38,
+      "end": 17.74
+    },
+    {
+      "word": "vello",
+      "start": 17.79,
+      "end": 18.2
+    },
+    {
+      "word": "en",
+      "start": 18.25,
+      "end": 18.47
+    },
+    {
+      "word": "sesenta",
+      "start": 18.52,
+      "end": 18.98
+    },
+    {
+      "word": "segundos,",
+      "start": 19.03,
+      "end": 19.54
+    },
+    {
+      "word": "sin",
+      "start": 19.81,
+      "end": 20.12
+    },
+    {
+      "word": "dolor",
+      "start": 20.17,
+      "end": 20.53
+    },
+    {
+      "word": "ni",
+      "start": 20.58,
+      "end": 20.81
+    },
+    {
+      "word": "tirones.",
+      "start": 20.86,
+      "end": 21.32
+    },
+    {
+      "word": "Eso",
+      "start": 21.79,
+      "end": 22.1
+    },
+    {
+      "word": "sí,",
+      "start": 22.15,
+      "end": 22.37
+    },
+    {
+      "word": "haz",
+      "start": 22.64,
+      "end": 22.91
+    },
+    {
+      "word": "primero",
+      "start": 22.96,
+      "end": 23.42
+    },
+    {
+      "word": "la",
+      "start": 23.47,
+      "end": 23.74
+    },
+    {
+      "word": "prueba",
+      "start": 23.79,
+      "end": 24.2
+    },
+    {
+      "word": "en",
+      "start": 24.25,
+      "end": 24.47
+    },
+    {
+      "word": "una",
+      "start": 24.52,
+      "end": 24.79
+    },
+    {
+      "word": "zona",
+      "start": 24.84,
+      "end": 25.2
+    },
+    {
+      "word": "pequeña.",
+      "start": 25.25,
+      "end": 25.71
+    },
+    {
+      "word": "Paso",
+      "start": 26.18,
+      "end": 26.5
+    },
+    {
+      "word": "dos:",
+      "start": 26.55,
+      "end": 26.82
+    },
+    {
+      "word": "escríbenos",
+      "start": 27.09,
+      "end": 27.73
+    },
+    {
+      "word": "por",
+      "start": 27.78,
+      "end": 28.05
+    },
+    {
+      "word": "WhatsApp",
+      "start": 28.1,
+      "end": 28.61
+    },
+    {
+      "word": "y",
+      "start": 28.66,
+      "end": 28.83
+    },
+    {
+      "word": "te",
+      "start": 28.88,
+      "end": 29.15
+    },
+    {
+      "word": "asesoramos.",
+      "start": 29.2,
+      "end": 29.8
+    },
+    {
+      "word": "Mira",
+      "start": 30.27,
+      "end": 30.59
+    },
+    {
+      "word": "las",
+      "start": 30.64,
+      "end": 30.91
+    },
+    {
+      "word": "categorías",
+      "start": 30.96,
+      "end": 31.6
+    },
+    {
+      "word": "de",
+      "start": 31.65,
+      "end": 31.87
+    },
+    {
+      "word": "la",
+      "start": 31.92,
+      "end": 32.14
+    },
+    {
+      "word": "tienda:",
+      "start": 32.19,
+      "end": 32.61
+    },
+    {
+      "word": "Kits,",
+      "start": 32.88,
+      "end": 33.23
+    },
+    {
+      "word": "Íntimo,",
+      "start": 33.5,
+      "end": 33.92
+    },
+    {
+      "word": "Corporal",
+      "start": 34.19,
+      "end": 34.69
+    },
+    {
+      "word": "y",
+      "start": 34.74,
+      "end": 34.92
+    },
+    {
+      "word": "Premium.",
+      "start": 34.97,
+      "end": 35.47
+    },
+    {
+      "word": "Pagas",
+      "start": 35.94,
+      "end": 36.3
+    },
+    {
+      "word": "al",
+      "start": 36.35,
+      "end": 36.58
+    },
+    {
+      "word": "recibir",
+      "start": 36.63,
+      "end": 37.09
+    },
+    {
+      "word": "y",
+      "start": 37.14,
+      "end": 37.35
+    },
+    {
+      "word": "te",
+      "start": 37.4,
+      "end": 37.63
+    },
+    {
+      "word": "llega",
+      "start": 37.68,
+      "end": 38.04
+    },
+    {
+      "word": "en",
+      "start": 38.09,
+      "end": 38.32
+    },
+    {
+      "word": "dos",
+      "start": 38.37,
+      "end": 38.68
+    },
+    {
+      "word": "a",
+      "start": 38.73,
+      "end": 38.9
+    },
+    {
+      "word": "cinco",
+      "start": 38.95,
+      "end": 39.32
+    },
+    {
+      "word": "días",
+      "start": 39.37,
+      "end": 39.69
+    },
+    {
+      "word": "hábiles.",
+      "start": 39.74,
+      "end": 40.24
+    },
+    {
+      "word": "Los",
+      "start": 40.71,
+      "end": 40.98
+    },
+    {
+      "word": "resultados",
+      "start": 41.03,
+      "end": 41.63
+    },
+    {
+      "word": "pueden",
+      "start": 41.68,
+      "end": 42.09
+    },
+    {
+      "word": "variar",
+      "start": 42.14,
+      "end": 42.59
+    },
+    {
+      "word": "según",
+      "start": 42.64,
+      "end": 43.01
+    },
+    {
+      "word": "cada",
+      "start": 43.06,
+      "end": 43.37
+    },
+    {
+      "word": "piel",
+      "start": 43.42,
+      "end": 43.74
+    },
+    {
+      "word": "y",
+      "start": 43.79,
+      "end": 44.01
+    },
+    {
+      "word": "la",
+      "start": 44.06,
+      "end": 44.28
+    },
+    {
+      "word": "constancia",
+      "start": 44.33,
+      "end": 44.93
+    },
+    {
+      "word": "de",
+      "start": 44.98,
+      "end": 45.21
+    },
+    {
+      "word": "uso.",
+      "start": 45.26,
+      "end": 45.57
+    }
+  ],
+  "claves": [
+    "dolor",
+    "Segura",
+    "sesenta",
+    "prueba",
+    "WhatsApp",
+    "recibir",
+    "variar"
+  ],
+  "pill": "Sin dolor ni tirones",
+  "golpes": [
+    5.58,
+    6.36,
+    15.37,
+    26.18,
+    35.94,
+    40.71
+  ],
+  "insertos": [
+    {
+      "tipo": "captura",
+      "at": 6.46,
+      "duracion": 19.57,
+      "media": "",
+      "titulo": "Elige tu kit",
+      "paso": 1,
+      "zonas": [
+        {
+          "x": 0.26,
+          "y": 0.2,
+          "w": 0.45,
+          "h": 0.42,
+          "en": 1.4,
+          "nota": ""
+        },
+        {
+          "x": 0.7,
+          "y": 0.2,
+          "w": 0.26,
+          "h": 0.2,
+          "en": 3.9,
+          "nota": "Kit La Segura"
+        },
+        {
+          "x": 0.26,
+          "y": 0.64,
+          "w": 0.7,
+          "h": 0.28,
+          "en": 9,
+          "nota": "Depilya + aclarador"
+        }
+      ],
+      "tarjetas": []
+    },
+    {
+      "tipo": "captura",
+      "at": 26.18,
+      "duracion": 3.99,
+      "media": "",
+      "titulo": "Escríbenos por WhatsApp",
+      "paso": 2,
+      "zonas": [
+        {
+          "x": 0.26,
+          "y": 0.64,
+          "w": 0.7,
+          "h": 0.28,
+          "en": 1.1,
+          "nota": "Asesoría"
+        }
+      ],
+      "tarjetas": []
+    },
+    {
+      "tipo": "carrusel",
+      "at": 30.27,
+      "duracion": 5.87,
+      "media": "",
+      "titulo": "Las categorías de Santorini",
+      "paso": 0,
+      "zonas": [],
+      "tarjetas": [
+        "Kits",
+        "Íntimo",
+        "Corporal",
+        "Premium"
+      ]
+    }
+  ],
+  "segundosCola": 1.2,
+  "colores": {}
+}

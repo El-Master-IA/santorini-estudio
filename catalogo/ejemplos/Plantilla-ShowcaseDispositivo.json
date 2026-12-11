@@ -1,0 +1,69 @@
+{
+  "variante": "telefono-3d",
+  "dispositivo": "auto",
+  "pantallas": [
+    {
+      "tipo": "inicio",
+      "texto": "",
+      "subtexto": "",
+      "items": [],
+      "numero": 0,
+      "media": "",
+      "segundos": 2,
+      "encuadre": "dispositivo",
+      "cambio": "fundido"
+    },
+    {
+      "tipo": "bloqueo",
+      "texto": "Hola",
+      "subtexto": "Santorini",
+      "items": [
+        "Tu pedido va en camino",
+        "Pagas al recibir"
+      ],
+      "numero": 0,
+      "media": "",
+      "segundos": 2.4,
+      "encuadre": "pantalla",
+      "cambio": "empuje"
+    },
+    {
+      "tipo": "media",
+      "texto": "Elige tu kit",
+      "subtexto": "",
+      "items": [],
+      "numero": 0,
+      "media": "",
+      "segundos": 2.2,
+      "encuadre": "pantalla",
+      "cambio": "fundido"
+    },
+    {
+      "tipo": "mapa",
+      "texto": "Tu pedido va en camino",
+      "subtexto": "Envío a toda Colombia",
+      "items": [],
+      "numero": 0,
+      "media": "",
+      "segundos": 2.6,
+      "encuadre": "inclinado",
+      "cambio": "flash"
+    },
+    {
+      "tipo": "titular",
+      "texto": "Llega en 2 a 5 días hábiles",
+      "subtexto": "Pagas al recibir",
+      "items": [],
+      "numero": 0,
+      "media": "",
+      "segundos": 2.2,
+      "encuadre": "pantalla",
+      "cambio": "tinta"
+    }
+  ],
+  "marca": "Santorini",
+  "frase": "Tu cuidado personal, a tu puerta.",
+  "render3d": "",
+  "segundosCierre": 2.6,
+  "colores": {}
+}

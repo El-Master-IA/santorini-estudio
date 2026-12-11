@@ -1,0 +1,25 @@
+node_modules/
+studio/out/
+.DS_Store
+*.log
+__pycache__/
+*.pyc
+
+# Material crudo de referentes (videos, transcripciones, skills de terceros): no se versiona
+referentes/_raw/
+
+# Chrome headless que descarga el renderer de Remotion
+.remotion/
+.playwright-mcp/
+
+# Material de Santorini: crudos, podcast, referentes descargados y renders. Son datos personales del cliente:
+# viven en el computador de trabajo, nunca en git.
+trabajo/
+studio/public/clientes/
+studio/public/voz/
+studio/src/data/*.voz.json
+
+.venv/
+# Ajustes de este computador (carpetas del Escritorio, Whisper): los escribe scripts/instalar.ps1
+estudio.local.json
+.remotion-licencia

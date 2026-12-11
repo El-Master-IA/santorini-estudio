@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="vendor/gsap.min.js"></script>
+    <style>
+      @font-face {
+        font-family: "Montserrat";
+        src: url("fonts/montserrat-latin.woff2") format("woff2");
+        font-weight: 100 900;
+        font-style: normal;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      :root {
+        --acento: #fe82c5;
+        --acento-profundo: #e0338a;
+        --acento-claro: #ffb3dc;
+      }
+      html, body {
+        width: 1080px; height: 1920px; overflow: hidden; background: #1c0b16;
+        font-family: "Montserrat", sans-serif;
+      }
+      #stage { position: absolute; inset: 0; perspective: 1400px; overflow: hidden; }
+      .bg { position: absolute; inset: 0; opacity: 0; }
+      #bg-light {
+        background: radial-gradient(ellipse 90% 52% at 50% 47%, #fff5fa 0%, #ffd9ec 42%, #e89bc4 78%, #2a1422 100%);
+      }
+      #bg-dark {
+        background:
+          radial-gradient(ellipse 70% 40% at 50% 50%, rgba(224, 51, 138, 0.26) 0%, rgba(224, 51, 138, 0.06) 45%, transparent 70%),
+          #1c0b16;
+      }
+      #vignette {
+        position: absolute; inset: 0; pointer-events: none;
+        background: radial-gradient(ellipse 85% 70% at 50% 50%, transparent 55%, rgba(18, 6, 13, 0.55) 100%);
+      }
+      #flash { position: absolute; inset: 0; background: #fff5fa; opacity: 0; pointer-events: none; }
+
+      .card {
+        position: absolute; inset: 0; visibility: hidden;
+        display: flex; align-items: center; justify-content: center;
+        transform-style: preserve-3d;
+      }
+      .cam {
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        transform-style: preserve-3d; gap: 6px;
+      }
+      .card.replace .cam { position: relative; width: 1080px; height: 600px; }
+      .card.replace .line { position: absolute; }
+      .line {
+        font-weight: 800; line-height: 0.92; letter-spacing: -0.035em; white-space: nowrap;
+        transform-style: preserve-3d; will-change: transform, filter, opacity;
+      }
+      .line .ch { display: inline-block; transform-style: preserve-3d; }
+      .line.flat { text-shadow: none !important; }
+
+      /* Sobre fondo claro: tinta ciruela con extrusión del mismo tono (efecto 3D). */
+      .line.on-light {
+        color: var(--c, #241019);
+        text-shadow:
+          0 2px 0 #4a2036, 0 4px 0 #5a2a45, 0 6px 0 #6a3454, 0 8px 0 #7a3e63,
+          0 18px 28px rgba(36, 16, 25, 0.35);
+      }
+      .line.on-light.box {
+        color: #fff5fa; background: #241019; padding: 0.06em 0.22em 0.1em;
+        text-shadow: none; box-shadow: 0 22px 40px rgba(36, 16, 25, 0.35);
+      }
+      /* Sobre ciruela: luz propia + extrusión oscura. */
+      .line.on-dark {
+        color: var(--c, #fff5fa);
+        text-shadow: 0 3px 0 rgba(18, 6, 13, 0.6), 0 0 22px color-mix(in srgb, var(--c, #fff) 55%, transparent);
+      }
+      .line.on-dark.glow {
+        text-shadow:
+          0 3px 0 rgba(0, 0, 0, 0.6),
+          0 0 18px color-mix(in srgb, var(--c, #fff) 80%, transparent),
+          0 0 64px color-mix(in srgb, var(--c, #fff) 55%, transparent),
+          0 0 140px color-mix(in srgb, var(--c, #fff) 35%, transparent);
+      }
+      .line.on-dark.box {
+        color: #241019; background: var(--c, #fe82c5); padding: 0.06em 0.22em 0.1em; text-shadow: none;
+        box-shadow: 0 0 60px color-mix(in srgb, var(--c, #fff) 55%, transparent);
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="__ID__" data-start="0" data-duration="6" data-width="1080" data-height="1920">
+      <div id="stage" data-layout-ignore>
+        <div id="bg-light" class="bg"></div>
+        <div id="bg-dark" class="bg"></div>
+      </div>
+      <div id="vignette" data-layout-ignore></div>
+      <div id="flash" data-layout-ignore></div>
+    </div>
+    <script>
+      // Acto 2 de la versión de 15 s. Tiempo local 0 = segundo 6,0 del reel
+      // (drop de la música). Pulso de 0,5 s.
+      const ACENTO = "#fe82c5"; // rosa; sobre rosa, texto en ciruela #241019
+      window.REEL = {
+        id: "__ID__",
+        duration: 6,
+        // Textos de EJEMPLO con datos que ya son públicos de Santorini (categorías, pago contraentrega, envío a
+        // toda Colombia, asesoría por WhatsApp). Los textos definitivos los aprueba Santorini; sin precios,
+        // montos ni promesas de resultado. Sin glow: kb/10 (sin neón); el énfasis va en color y en caja.
+        cards: [
+          {
+            t: 0, d: 1, bg: "light", flash: true,
+            cam: { from: { rotationZ: -6, rotationY: 14, scale: 1 }, to: { rotationZ: -2, rotationY: -6, scale: 1.1 } },
+            lines: [
+              { text: "Kits", size: 170, enter: "swingR", at: 0 },
+              { text: "Íntimo", size: 130, enter: "slam", box: true, at: 0.5 },
+            ],
+          },
+          {
+            t: 1, d: 1, bg: "light",
+            cam: { from: { rotationZ: 5, rotationY: -12, scale: 1.05 }, to: { rotationZ: 1, rotationY: 8, scale: 1.14 } },
+            lines: [
+              { text: "Corporal", size: 130, enter: "swingL", at: 0 },
+              { text: "Premium", size: 160, enter: "flip", at: 0.5, color: "#e0338a" },
+            ],
+          },
+          {
+            t: 2, d: 2, bg: "dark", flash: true, replace: true,
+            cam: { from: { rotationZ: -4, rotationX: 10, scale: 1 }, to: { rotationZ: 3, rotationX: -6, scale: 1.12 } },
+            lines: [
+              { text: "Paga", size: 150, enter: "zoom", at: 0 },
+              { text: "contraentrega", size: 108, enter: "slam", color: ACENTO, at: 0.5 },
+              { text: "Envío a", size: 170, enter: "swingR", at: 1.0 },
+              { text: "toda Colombia", size: 110, enter: "slam", color: ACENTO, at: 1.5 },
+            ],
+          },
+          {
+            t: 4, d: 1, bg: "dark", flash: true,
+            cam: { from: { rotationY: 18, scale: 0.96 }, to: { rotationY: -10, scale: 1.12 } },
+            lines: [{ text: "Pagas", size: 170, split: true, enter: "drop", at: 0 }],
+          },
+          {
+            t: 5, d: 1, bg: "dark",
+            align: "center",
+            cam: { from: { rotationZ: -3, scale: 1.02 }, to: { rotationZ: 1, scale: 1.1 } },
+            lines: [
+              { text: "Asesoría", size: 150, enter: "rise", at: 0, color: "#fff5fa" },
+              { text: "por WhatsApp", size: 108, enter: "slam", box: true, color: ACENTO, at: 0.5 },
+            ],
+          },
+        ],
+      };
+    </script>
+    <script src="kinetic.js"></script>
+  </body>
+</html>

@@ -1,0 +1,77 @@
+{
+  "variante": "lavanda-contraste",
+  "beats": [
+    {
+      "tipo": "objeto",
+      "fondo": "claro",
+      "texto": "Tu / *rutina*",
+      "nota": "",
+      "segundos": 2.4,
+      "media": "",
+      "items": [],
+      "cifra": 0,
+      "sufijo": "",
+      "pill": ""
+    },
+    {
+      "tipo": "objeto",
+      "fondo": "claro",
+      "texto": "Cuidarte / con *constancia*",
+      "nota": "y con *asesoría* por WhatsApp",
+      "segundos": 3,
+      "media": "",
+      "items": [],
+      "cifra": 0,
+      "sufijo": "",
+      "pill": ""
+    },
+    {
+      "tipo": "lista",
+      "fondo": "oscuro",
+      "texto": "Y además / *tienes*",
+      "nota": "",
+      "segundos": 3.6,
+      "media": "",
+      "items": [
+        "Pagas al recibir",
+        "Envío a toda Colombia",
+        "Pago con ADDI o PSE",
+        "Kits con regalo"
+      ],
+      "cifra": 0,
+      "sufijo": "",
+      "pill": ""
+    },
+    {
+      "tipo": "cifra",
+      "fondo": "claro",
+      "texto": "Elige entre",
+      "nota": "",
+      "segundos": 3.4,
+      "media": "",
+      "items": [],
+      "cifra": 4,
+      "sufijo": "categorías",
+      "pill": "04 categorías"
+    },
+    {
+      "tipo": "objeto",
+      "fondo": "claro",
+      "texto": "Pides / *y listo*",
+      "nota": "llega en *2 a 5 días hábiles*",
+      "segundos": 3,
+      "media": "",
+      "items": [],
+      "cifra": 0,
+      "sufijo": "",
+      "pill": ""
+    }
+  ],
+  "cierre": {
+    "texto": "Escríbenos / por *WhatsApp*",
+    "firma": "@santorini.tienda",
+    "media": "",
+    "segundos": 2.8
+  },
+  "colores": {}
+}

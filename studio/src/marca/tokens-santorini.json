@@ -1,0 +1,260 @@
+{
+ "name": "Santorini",
+ "version": 1,
+ "color": {
+  "themes": [
+   {
+    "id": "dark",
+    "name": "Negro (principal)"
+   },
+   {
+    "id": "light",
+    "name": "Claro"
+   }
+  ],
+  "tokens": [
+   {
+    "name": "ciruela-marca",
+    "value": {
+     "dark": "#1c0b16",
+     "light": "#1c0b16"
+    },
+    "usage": "Ciruela del encabezado de la tienda (theme-color). Fondo principal del tema Ciruela."
+   },
+   {
+    "name": "ciruela-texto",
+    "value": {
+     "dark": "#241019",
+     "light": "#241019"
+    },
+    "usage": "Texto principal de la tienda sobre blanco y texto sobre rosa-marca (8.2:1)."
+   },
+   {
+    "name": "rosa-marca",
+    "value": {
+     "dark": "#fe82c5",
+     "light": "#fe82c5"
+    },
+    "usage": "Rosa del símbolo y de la tienda. Bloques, formas, subrayados y texto sobre ciruela en cualquier tamaño (8.2:1)."
+   },
+   {
+    "name": "fucsia-marca",
+    "value": {
+     "dark": "#e0338a",
+     "light": "#e0338a"
+    },
+    "usage": "Fucsia de los botones de compra. Botones y píldoras; texto blanco encima solo de 24 px o más (4.2:1)."
+   },
+   {
+    "name": "rosa-claro",
+    "value": {
+     "dark": "#ffb3dc",
+     "light": "#ffb3dc"
+    },
+    "usage": "Brillo del rosa para titulares grandes y destellos."
+   },
+   {
+    "name": "blanco-marca",
+    "value": {
+     "dark": "#ffffff",
+     "light": "#ffffff"
+    },
+    "usage": "Blanco de la S del símbolo y de los fondos claros de la tienda."
+   },
+   {
+    "name": "surface",
+    "value": {
+     "dark": "#1c0b16",
+     "light": "#ffffff"
+    },
+    "usage": "Fondo: ciruela en tema Ciruela, blanco en tema Claro (como la tienda)."
+   },
+   {
+    "name": "surface-raised",
+    "value": {
+     "dark": "#2a1422",
+     "light": "#fff0f7"
+    },
+    "usage": "Tarjetas y paneles."
+   },
+   {
+    "name": "surface-inverse",
+    "value": {
+     "dark": "#fff5fa",
+     "light": "#1c0b16"
+    },
+    "usage": "Bloque invertido."
+   },
+   {
+    "name": "border",
+    "value": {
+     "dark": "#432036",
+     "light": "#f3d6e5"
+    },
+    "usage": "Líneas y divisores."
+   },
+   {
+    "name": "border-strong",
+    "value": {
+     "dark": "#5e2f4c",
+     "light": "#e6a9c9"
+    },
+    "usage": "Bordes con énfasis."
+   },
+   {
+    "name": "ink",
+    "value": {
+     "dark": "#fff5fa",
+     "light": "#241019"
+    },
+    "usage": "Texto principal."
+   },
+   {
+    "name": "ink-muted",
+    "value": {
+     "dark": "#c9a9bb",
+     "light": "#6b4a5c"
+    },
+    "usage": "Texto secundario."
+   },
+   {
+    "name": "accent-text",
+    "value": {
+     "dark": "#fe82c5",
+     "light": "#c21f74"
+    },
+    "usage": "Texto de acento legible en cada tema."
+   },
+   {
+    "name": "on-fucsia",
+    "value": {
+     "dark": "#ffffff",
+     "light": "#ffffff"
+    },
+    "usage": "Texto grande sobre fucsia-marca."
+   },
+   {
+    "name": "focus-ring",
+    "value": {
+     "dark": "#ffb3dc",
+     "light": "#e0338a"
+    },
+    "usage": "Foco y selección."
+   }
+  ]
+ },
+ "type": {
+  "families": {
+   "display": "Montserrat, \"Arial\", sans-serif",
+   "sans": "Urbanist, \"Helvetica Neue\", Arial, sans-serif"
+  },
+  "groups": [
+   {
+    "name": "Display",
+    "family": "display",
+    "styles": [
+     {
+      "name": "display",
+      "fontSize": "96px",
+      "lineHeight": "0.95",
+      "fontWeight": 800,
+      "sample": "BLACK MONTH",
+      "usage": "Titular grande, MAYÚSCULAS, como el hero de la tienda. En ink o rosa-marca."
+     },
+     {
+      "name": "h1",
+      "fontSize": "48px",
+      "lineHeight": "1.05",
+      "fontWeight": 700,
+      "usage": "Titulares de pieza."
+     },
+     {
+      "name": "dato",
+      "fontSize": "32px",
+      "lineHeight": "1.1",
+      "fontWeight": 800,
+      "sample": "Paga al recibir",
+      "usage": "Beneficios y datos destacados (solo los que confirma Santorini)."
+     }
+    ]
+   },
+   {
+    "name": "Text",
+    "family": "sans",
+    "styles": [
+     {
+      "name": "eyebrow",
+      "fontSize": "24px",
+      "lineHeight": "1",
+      "fontWeight": 700,
+      "letterSpacing": "0.08em",
+      "sample": "CUIDADO ÍNTIMO",
+      "usage": "Línea sobre el titular (categoría)."
+     },
+     {
+      "name": "h2",
+      "fontSize": "22px",
+      "lineHeight": "28px",
+      "fontWeight": 700,
+      "usage": "Subtítulos."
+     },
+     {
+      "name": "body",
+      "fontSize": "19px",
+      "lineHeight": "28px",
+      "fontWeight": 500,
+      "usage": "Texto corrido (19 px como la tienda)."
+     },
+     {
+      "name": "label",
+      "fontSize": "14px",
+      "lineHeight": "16px",
+      "fontWeight": 700,
+      "letterSpacing": "0.02em",
+      "usage": "Botones en píldora y etiquetas."
+     }
+    ]
+   }
+  ]
+ },
+ "spacing": {
+  "tokens": [
+   {
+    "name": "space-1",
+    "value": "4px",
+    "usage": "Ajustes finos."
+   },
+   {
+    "name": "space-2",
+    "value": "8px",
+    "usage": "Entre icono y texto."
+   },
+   {
+    "name": "space-3",
+    "value": "12px",
+    "usage": "Grosor de la barra tricolor separadora; gutter del mosaico de aplicaciones."
+   },
+   {
+    "name": "space-4",
+    "value": "16px",
+    "usage": "Padding de tarjetas y botones."
+   },
+   {
+    "name": "space-6",
+    "value": "24px",
+    "usage": "Entre bloques de una tarjeta."
+   },
+   {
+    "name": "space-12",
+    "value": "48px",
+    "usage": "Márgenes de pieza y entre secciones."
+   }
+  ]
+ },
+ "radius": {
+  "chico": "12px",
+  "medio": "20px",
+  "grande": "32px",
+  "pildora": "999px"
+ }
+}

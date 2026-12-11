@@ -1,0 +1,60 @@
+{
+  "variante": "crema-rojo",
+  "beats": [
+    {
+      "tipo": "frase",
+      "texto": "Adiós vello / *sin dolor* / ni _tirones_",
+      "segundos": 2.4,
+      "recorte": "",
+      "imagen": "",
+      "golpe": false
+    },
+    {
+      "tipo": "impacto",
+      "texto": "*60 / segundos*",
+      "segundos": 2.2,
+      "recorte": "",
+      "imagen": "",
+      "golpe": true
+    },
+    {
+      "tipo": "frase",
+      "texto": "depilador en gel / + *aclarador* / en un _kit_",
+      "segundos": 2.6,
+      "recorte": "",
+      "imagen": "",
+      "golpe": false
+    },
+    {
+      "tipo": "objeto",
+      "texto": "Pagas / *al recibir*",
+      "segundos": 2.8,
+      "recorte": "",
+      "imagen": "",
+      "golpe": false
+    },
+    {
+      "tipo": "oscuro",
+      "texto": "envío a / *toda Colombia*",
+      "segundos": 2.4,
+      "recorte": "",
+      "imagen": "",
+      "golpe": true
+    },
+    {
+      "tipo": "impacto",
+      "texto": "*Santorini*",
+      "segundos": 2,
+      "recorte": "",
+      "imagen": "",
+      "golpe": true
+    }
+  ],
+  "cierre": {
+    "texto": "Escríbenos / por _WhatsApp_",
+    "firma": "@santorini.tienda",
+    "recorte": "",
+    "segundos": 2.8
+  },
+  "colores": {}
+}

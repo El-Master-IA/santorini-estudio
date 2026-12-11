@@ -1,0 +1,102 @@
+{
+  "variante": "noche-cristal",
+  "escenas": [
+    {
+      "tipo": "gancho",
+      "titulo": "",
+      "items": [
+        "Pagas",
+        "al",
+        "recibir"
+      ],
+      "desde": 0,
+      "hasta": 0,
+      "media": "",
+      "segundos": 1.8
+    },
+    {
+      "tipo": "tarjetas",
+      "titulo": "Tu pedido en Santorini",
+      "items": [
+        "Pago|Contraentrega",
+        "Envío|Toda Colombia",
+        "Entrega|2 a 5 días hábiles",
+        "Cuotas|ADDI o PSE"
+      ],
+      "desde": 0,
+      "hasta": 0,
+      "media": "",
+      "segundos": 2.8
+    },
+    {
+      "tipo": "contador",
+      "titulo": "Categorías",
+      "items": [
+        "Para ti"
+      ],
+      "desde": 0,
+      "hasta": 4,
+      "media": "",
+      "segundos": 3.4
+    },
+    {
+      "tipo": "bento",
+      "titulo": "Todo en un lugar",
+      "items": [
+        "Kits|Con regalo",
+        "Íntimo|Piel de Oro",
+        "Corporal|Piel de Oro",
+        "Premium|Para consentirte",
+        "Asesoría|Por WhatsApp"
+      ],
+      "desde": 0,
+      "hasta": 0,
+      "media": "",
+      "segundos": 3.6
+    },
+    {
+      "tipo": "morph",
+      "titulo": "Del pedido a tu casa",
+      "items": [
+        "Escribes por WhatsApp",
+        "Eliges tu kit",
+        "Lo recibes en casa",
+        "Pagas al recibir"
+      ],
+      "desde": 0,
+      "hasta": 0,
+      "media": "",
+      "segundos": 3.6
+    },
+    {
+      "tipo": "captura",
+      "titulo": "Así se ve la tienda",
+      "items": [
+        "Elegir kit",
+        "Pagar al recibir"
+      ],
+      "desde": 0,
+      "hasta": 0,
+      "media": "",
+      "segundos": 3.4
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Así de fácil",
+      "items": [
+        "Escribes por WhatsApp|Paso 1",
+        "Eliges tu kit|Paso 2",
+        "Pagas al recibir|Paso 3"
+      ],
+      "desde": 0,
+      "hasta": 0,
+      "media": "",
+      "segundos": 2.8
+    }
+  ],
+  "marca": "Santorini",
+  "frase": "Tu cuidado personal, a tu puerta.",
+  "cta": "Escríbenos por WhatsApp",
+  "segundosCierre": 3,
+  "colores": {}
+}

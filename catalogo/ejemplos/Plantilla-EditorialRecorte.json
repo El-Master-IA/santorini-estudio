@@ -1,0 +1,66 @@
+{
+  "variante": "gris-script",
+  "beats": [
+    {
+      "tipo": "objeto",
+      "apoyo": "Si depilarte te cansa",
+      "titular": "prueba *La Segura*",
+      "segundos": 2.8,
+      "media": "",
+      "items": [],
+      "cifra": 0,
+      "sufijo": ""
+    },
+    {
+      "tipo": "cifra",
+      "apoyo": "para cuidarte en Santorini",
+      "titular": "",
+      "segundos": 3,
+      "media": "",
+      "items": [],
+      "cifra": 4,
+      "sufijo": " categorías"
+    },
+    {
+      "tipo": "tarjeta",
+      "apoyo": "",
+      "titular": "Kits con regalo / y envío a toda Colombia",
+      "segundos": 2.2,
+      "media": "",
+      "items": [],
+      "cifra": 0,
+      "sufijo": ""
+    },
+    {
+      "tipo": "lista",
+      "apoyo": "",
+      "titular": "Lo que *sí* tienes",
+      "segundos": 3.4,
+      "media": "",
+      "items": [
+        "Pagas al recibir",
+        "Cuotas con ADDI o PSE",
+        "Asesoría por WhatsApp"
+      ],
+      "cifra": 0,
+      "sufijo": ""
+    },
+    {
+      "tipo": "objeto",
+      "apoyo": "Tu pedido llega",
+      "titular": "en *2 a 5* días hábiles",
+      "segundos": 3,
+      "media": "",
+      "items": [],
+      "cifra": 0,
+      "sufijo": ""
+    }
+  ],
+  "cierre": {
+    "texto": "Escríbenos por *WhatsApp*",
+    "firma": "@santorini.tienda",
+    "logo": "",
+    "segundos": 2.2
+  },
+  "colores": {}
+}

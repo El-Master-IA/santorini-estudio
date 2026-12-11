@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="vendor/gsap.min.js"></script>
+    <style>
+      @font-face {
+        font-family: "Montserrat";
+        src: url("fonts/montserrat-latin.woff2") format("woff2");
+        font-weight: 100 900;
+        font-style: normal;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        width: 1080px; height: 1920px; overflow: hidden; background: #1c0b16;
+        font-family: "Montserrat", sans-serif; color: #fff;
+      }
+      #halo {
+        position: absolute; left: 50%; top: 820px; width: 1400px; height: 1000px;
+        margin-left: -700px; margin-top: -500px; border-radius: 50%;
+        background: radial-gradient(closest-side, rgba(224, 51, 138, 0.40), rgba(224, 51, 138, 0.10) 55%, transparent 100%);
+        opacity: 0;
+      }
+      #streak {
+        position: absolute; left: -400px; top: 0; width: 260px; height: 1920px;
+        background: linear-gradient(90deg, transparent, rgba(255, 179, 220, 0.5), transparent);
+        transform: skewX(-18deg); filter: blur(30px); opacity: 0;
+      }
+      /* Marca: símbolo (≤ 400 px de alto) y el nombre en Montserrat a su lado. No hay wordmark. */
+      #brand {
+        position: absolute; left: 0; top: 820px; width: 1080px; height: 340px; margin-top: -170px;
+        display: flex; align-items: center; justify-content: center; gap: 36px;
+      }
+      #logo-wrap { position: relative; width: 320px; height: 320px; flex: none; }
+      #logo {
+        position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain;
+        filter: drop-shadow(0 0 28px rgba(254, 130, 197, 0.35)) drop-shadow(0 24px 40px rgba(18, 6, 13, 0.6));
+      }
+      /* Brillo que recorre el símbolo: recortado con su silueta. */
+      #shine {
+        position: absolute; inset: 0;
+        -webkit-mask: url("assets/simbolo.png") center / contain no-repeat;
+        mask: url("assets/simbolo.png") center / contain no-repeat;
+        background: linear-gradient(105deg, transparent 35%, rgba(255, 245, 250, 0.95) 50%, transparent 65%);
+        background-size: 300% 100%; background-position: 120% 0;
+        mix-blend-mode: screen;
+      }
+      #name { font-size: 118px; font-weight: 800; letter-spacing: -0.02em; color: #fff5fa; white-space: nowrap; }
+      .info { position: absolute; left: 0; width: 1080px; text-align: center; }
+      #dates { top: 1180px; font-size: 64px; font-weight: 800; letter-spacing: 0.02em; }
+      #place { top: 1268px; font-size: 36px; font-weight: 600; letter-spacing: 0.04em; color: #c9a9bb; }
+      #cta { top: 1440px; font-size: 44px; font-weight: 800; letter-spacing: 0.02em; color: #fe82c5; }
+      #badges { position: absolute; top: 1520px; left: 0; width: 1080px; display: flex; justify-content: center; gap: 28px; }
+      .badge {
+        display: flex; flex-direction: column; justify-content: center;
+        width: 330px; height: 104px; padding: 0 34px; border-radius: 52px;
+        background: #2a1422; border: 2.5px solid #fe82c5;
+        box-shadow: 0 0 40px rgba(224, 51, 138, 0.25);
+      }
+      .badge small { font-size: 19px; font-weight: 600; letter-spacing: 0.04em; color: #c9a9bb; }
+      .badge b { font-size: 40px; font-weight: 800; letter-spacing: -0.01em; line-height: 1.05; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="__ID__" data-start="0" data-duration="3" data-width="1080" data-height="1920">
+      <div id="halo"></div>
+      <div id="streak" data-layout-ignore></div>
+      <div id="brand">
+        <div id="logo-wrap">
+          <img id="logo" src="assets/simbolo.png" alt="Santorini" />
+          <div id="shine"></div>
+        </div>
+        <div id="name">Santorini</div>
+      </div>
+      <div id="dates" class="info">Cosmética y cuidado personal</div>
+      <div id="place" class="info">Paga contraentrega</div>
+      <div id="cta" class="info">Asesoría por WhatsApp</div>
+      <div id="badges">
+        <div class="badge"><small>Envío</small><b>A toda Colombia</b></div>
+        <div class="badge"><small>Pago</small><b>Al recibir</b></div>
+      </div>
+    </div>
+    <script>
+      // Textos de EJEMPLO: Santorini aprueba los suyos (sin precios, montos, plazos ni promesas). Los chips de abajo
+      // se borran si no aplican. Acto 3 (cierre), común a las dos versiones. Arranca en el silencio de la
+      // música: el símbolo cae justo con el golpe. El símbolo no pasa de 400 px de alto.
+      const tl = gsap.timeline({ paused: true });
+      tl.fromTo("#streak", { x: 0, opacity: 0.9 }, { x: 1900, opacity: 0.9, duration: 0.45, ease: "power2.inOut" }, 0);
+      tl.fromTo("#halo", { opacity: 0, scale: 0.6 }, { opacity: 1, scale: 1, duration: 0.8, ease: "expo.out" }, 0.05);
+      tl.fromTo(
+        "#logo-wrap",
+        { scale: 1.25, opacity: 0, filter: "blur(30px) brightness(3)" },
+        { scale: 1, opacity: 1, filter: "blur(0px) brightness(1)", duration: 0.55, ease: "expo.out" },
+        0.08,
+      );
+      tl.from("#name", { x: 40, opacity: 0, filter: "blur(12px)", duration: 0.5, ease: "expo.out" }, 0.3);
+      tl.to("#brand", { scale: 1.04, duration: 2.37, ease: "none" }, 0.63);
+      tl.fromTo("#shine", { backgroundPosition: "120% 0" }, { backgroundPosition: "-20% 0", duration: 0.7, ease: "power2.inOut" }, 0.55);
+      tl.from("#dates", { y: 40, opacity: 0, filter: "blur(12px)", duration: 0.4, ease: "expo.out" }, 0.75);
+      tl.from("#place", { y: 30, opacity: 0, scaleX: 1.25, filter: "blur(8px)", duration: 0.5, ease: "expo.out" }, 0.9);
+      tl.from("#cta", { y: 30, opacity: 0, duration: 0.4, ease: "expo.out" }, 1.25);
+      tl.from(".badge", { y: 60, opacity: 0, scale: 0.9, duration: 0.45, ease: "back.out(1.6)", stagger: 0.12 }, 1.4);
+      tl.fromTo("#shine", { backgroundPosition: "120% 0" }, { backgroundPosition: "-20% 0", duration: 0.7, ease: "power2.inOut", immediateRender: false }, 2.1);
+      tl.set({}, {}, 3);
+      window.__timelines = window.__timelines || {};
+      window.__timelines["__ID__"] = tl;
+    </script>
+  </body>
+</html>

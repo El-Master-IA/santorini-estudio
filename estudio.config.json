@@ -1,0 +1,14 @@
+{
+  "$comentario": "Configuración del estudio. Todo corre en este computador: renders, transcripción con Whisper, mediciones y lotes de imágenes.",
+  "whisper": {
+    "modelo": "medium",
+    "dispositivo": "auto",
+    "precision": "int8",
+    "idioma": "es"
+  },
+  "render": {
+    "concurrencia": 0,
+    "timeout_ms": 180000
+  },
+  "carpeta_trabajo": "trabajo"
+}

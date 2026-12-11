@@ -1,0 +1,61 @@
+{
+  "variante": "tarjetas-perspectiva",
+  "antes": "",
+  "etiquetaAntes": "Antes",
+  "etiquetaDespues": "Después",
+  "estados": [
+    {
+      "estilo": "video",
+      "texto": "adiós vello en 60 segundos",
+      "clave": "adiós",
+      "media": "",
+      "segundos": 1.8,
+      "entrada": "corte"
+    },
+    {
+      "estilo": "reticula",
+      "texto": "sin dolor ni tirones",
+      "clave": "dolor",
+      "media": "",
+      "segundos": 1.8,
+      "entrada": "cortina"
+    },
+    {
+      "estilo": "video",
+      "texto": "primero, la prueba en zona pequeña",
+      "clave": "prueba",
+      "media": "",
+      "segundos": 1.9,
+      "entrada": "corte"
+    },
+    {
+      "estilo": "crema",
+      "texto": "con constancia, el aclarador ayuda a aclarar",
+      "clave": "constancia",
+      "media": "",
+      "segundos": 2,
+      "entrada": "rasgado"
+    },
+    {
+      "estilo": "reticula",
+      "texto": "los resultados pueden variar",
+      "clave": "variar",
+      "media": "",
+      "segundos": 1.6,
+      "entrada": "corte"
+    },
+    {
+      "estilo": "crema",
+      "texto": "tu Kit La Segura te espera",
+      "clave": "Segura",
+      "media": "",
+      "segundos": 2.6,
+      "entrada": "corte"
+    }
+  ],
+  "timeline": {
+    "etiqueta": "Línea de tiempo",
+    "media": ""
+  },
+  "colores": {}
+}

@@ -1,0 +1,33 @@
+{
+  "nombre": "Santorini",
+  "firma": "Santorini",
+  "origen": "Marca tomada de santorinitienda.com (2026-12-11): símbolo oficial (S blanca en círculo rosa), rosa #FE82C5, fucsia de botones #E0338A, ciruela #241019 y #1c0b16 (theme-color), Montserrat y Urbanist. No hay manual de marca entregado; si Santorini lo envía, se actualizan marca.json y tokens-santorini.json. Tema Ciruela (oscuro), como el encabezado de la tienda.",
+  "colores": {
+    "fondo": "#1c0b16",
+    "superficie": "#2a1422",
+    "linea": "#432036",
+    "texto": "#fff5fa",
+    "suave": "#c9a9bb",
+    "acento": "#fe82c5",
+    "acentoProfundo": "#e0338a",
+    "acentoClaro": "#ffb3dc",
+    "sombraCalida": "#12060d"
+  },
+  "fuentes": {
+    "titulo": "Montserrat",
+    "texto": "Urbanist",
+    "mono": "JetBrains Mono"
+  },
+  "radios": { "chico": 12, "medio": 20, "grande": 32 },
+  "logos": {
+    "simbolo": "marca/simbolo-santorini.png"
+  },
+  "reglas": [
+    "Titulares en Montserrat 700-800; texto en Urbanist. Botones y etiquetas en píldora (radio completo), como la tienda.",
+    "El rosa #fe82c5 sobre ciruela se lee bien en cualquier tamaño (8.2:1). Texto blanco sobre fucsia #e0338a solo de 24 px o más (4.2:1); sobre rosa, el texto va en ciruela #241019.",
+    "El símbolo (S blanca en círculo rosa) no se redibuja, no se recolorea y no se genera con IA: se usa simbolo-santorini.png. No hay wordmark oficial: el nombre se escribe en Montserrat junto al símbolo, como en la tienda.",
+    "El símbolo viene de un archivo de 400 px: no se usa a más de 400 px de alto. Para piezas grandes se pide a Santorini el logo en vector.",
+    "Piel de Oro es una marca aliada: su logo no se usa en este estudio salvo que Santorini lo pida.",
+    "Cosmética íntima y corporal: no se prometen resultados médicos ni tiempos que la ficha del producto no diga; los antes y después son de clientas reales con su permiso y llevan «Los resultados pueden variar»."
+  ]
+}

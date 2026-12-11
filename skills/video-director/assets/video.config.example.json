@@ -1,0 +1,73 @@
+{
+  "$comment": "Copiar a trabajo/<pieza>/video.config.json. Los nombres de routes y screens son de ejemplo: usa las pantallas reales del sitio. Las rutas son relativas a la raíz del estudio. device: \"phone\" o \"laptop\"; se puede cambiar por comando con --device. Sin credenciales: si hay que entrar a una cuenta, la contraseña la escribe Santorini en su equipo y no va aquí.",
+  "device": "phone",
+  "app": {
+    "name": "Santorini",
+    "baseUrl": "https://santorinitienda.com",
+    "chrome": "",
+    "colorScheme": "dark",
+    "locale": "es-CO",
+    "dismissText": [
+      "Solo lo necesario"
+    ],
+    "dismissButtons": [
+      "Cerrar",
+      "Ahora no",
+      "Más tarde"
+    ],
+    "replaceText": [],
+    "replaceInputs": [],
+    "hideEmptyCards": {
+      "routes": [],
+      "gridSelector": ".grid",
+      "minLines": 2
+    },
+    "viewports": {
+      "phone": {
+        "width": 393,
+        "height": 852,
+        "scale": 3
+      },
+      "laptop": {
+        "width": 1512,
+        "height": 982,
+        "scale": 2
+      }
+    }
+  },
+  "routes": [
+    "inicio",
+    "kits",
+    "producto",
+    "carrito",
+    "pago"
+  ],
+  "out": "trabajo/mi-pieza",
+  "brand": {
+    "primary": "#fe82c5",
+    "soft": "#c9a9bb",
+    "hot": "#e0338a",
+    "font": "Montserrat",
+    "icon": "studio/public/marca/simbolo-santorini.png",
+    "logo": "studio/public/marca/simbolo-santorini.png"
+  },
+  "phone": {
+    "screens": [
+      "inicio",
+      "kits",
+      "producto",
+      "carrito",
+      "pago"
+    ]
+  },
+  "music": {
+    "bpm": 120,
+    "file": "trabajo/mi-pieza/audio/music.wav"
+  },
+  "laptop": {
+    "screens": [
+      "inicio",
+      "producto"
+    ]
+  }
+}
